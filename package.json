@@ -1,0 +1,36 @@
+{
+  "name": "@sarmkadan/csv-fast",
+  "version": "1.0.0",
+  "description": "High-performance CSV parser and writer - streaming, typed columns, large files, custom delimiters",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "author": "Vladyslav Zaiets <rutova2@gmail.com> (https://sarmkadan.com)",
+  "license": "MIT",
+  "homepage": "https://sarmkadan.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sarmkadan/csv-fast"
+  },
+  "bugs": {
+    "url": "https://github.com/Sarmkadan/csv-fast/issues"
+  },
+  "keywords": [
+    "csv",
+    "parser",
+    "reader",
+    "writer",
+    "stream",
+    "data",
+    "export"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}

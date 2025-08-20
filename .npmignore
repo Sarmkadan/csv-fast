@@ -1,0 +1,14 @@
+.git
+.gitignore
+test/
+tests/
+*.test.js
+*.spec.js
+*.bench.js
+.eslintrc*
+.prettierrc*
+.editorconfig
+.DS_Store
+coverage/
+.nyc_output/
+node_modules/
